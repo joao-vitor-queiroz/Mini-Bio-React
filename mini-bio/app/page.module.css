@@ -1,3 +1,9 @@
 .containerMain{
+  background-color: royalblue;
+  color: white;
+  font-family: Helvetica;
+  width: 500px;
   margin: auto;
+  padding: 50px;
+  border-radius: 50px;
 }
