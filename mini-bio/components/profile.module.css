@@ -1,0 +1,12 @@
+.containerProfile{
+    text-align: center;
+}
+
+.foto {
+    width: 300px;
+    border-radius: 50%;
+}
+
+.nome {
+    margin-top: 20px;
+}
